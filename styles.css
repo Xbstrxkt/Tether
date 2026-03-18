@@ -12,6 +12,10 @@ body {
 }
 
 /* ===== Header ===== */
+/* ===== Header (Removed standalone, logo moved to nav) ===== */
+header {
+    display: none;
+}
 header {
     background: white;
     color: #333;
